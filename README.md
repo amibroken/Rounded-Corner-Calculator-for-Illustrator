@@ -1,5 +1,7 @@
 ## Corner Harmony script for Adobe Illustrator
 
+![promo](promo.png)
+
 *Instructions in other languages: [Русский](README.ru.md)*
 
 In UX/UI design, the inner corner radius should match the outer one and the gap between them. Calculating it by hand is slow and error-prone. The script detects which shape is sharp and which is rounded, calculates the radius, and shows the result in a window with a live preview. If the shapes are offset, it can align and fit them first, then round only the corners where the gaps are equal
