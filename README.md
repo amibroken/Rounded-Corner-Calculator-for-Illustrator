@@ -2,7 +2,7 @@
 
 In UX/UI design, the inner corner radius should match the outer one and the gap between them. Calculating it by hand is slow and error-prone. The script detects which shape is sharp and which is rounded, calculates the radius, and shows the result in a window with a live preview. If the shapes are offset, it can align and fit them first, then round only the corners where the gaps are equal
 
-### Features
+### 🚀 Features
 
 - Rounding by R1 = R2 − G (inner shape) and R1 = R2 + G (outer shape)
 - Auto-detects sharp and rounded corners, including shapes with two sharp corners and circles
