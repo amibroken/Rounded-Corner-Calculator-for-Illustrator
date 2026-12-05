@@ -39,12 +39,9 @@
 
 [![Download](https://img.shields.io/badge/Download-MatchObjects.jsx-blue.svg)](/RoundCorner.jsx)
 
+### Скриншоты
 
-![script_screenshot1_eng](https://ibb.co/TBnyd4dZ)
+![script_screenshot2_ru](screenshots/ru_main2.jpg)
 
-![script_screenshot2_eng](https://ibb.co/HWnv6d0)
-
-![script_screenshot12_ru](https://ibb.co/yB5PdCZS)
-
-![script_screenshot2_ru](https://ibb.co/Z6xcVxpz)
+![script_screenshot1_eng](screenshots/ru_main.jpg)
 
