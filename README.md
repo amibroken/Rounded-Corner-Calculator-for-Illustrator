@@ -34,3 +34,10 @@ In UX/UI design, the inner corner radius should match the outer one and the gap 
 **Русская версия**
 
 [![Download](https://img.shields.io/badge/Download-MatchObjects.jsx-blue.svg)](/RoundCorner.jsx)
+
+
+### Скриншоты
+
+![script_screenshot2_eng](screenshots/eng_main2.jpg)
+![script_screenshot1_eng](screenshots/eng_main.jpg)
+
